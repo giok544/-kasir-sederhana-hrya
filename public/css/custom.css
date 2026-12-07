@@ -1,0 +1,321 @@
+/* ============================================================
+   CUSTOM CSS — Tampilan Website Lebih Menarik & Modern
+   Digunakan bersama AdminLTE (Admin Panel). Tidak perlu build.
+   Warna utama: Pink / Violet / Emerald dengan nuansa lembut.
+   ============================================================ */
+
+:root {
+  --lively-blue: #3b82f6;
+  --lively-blue-dark: #2563eb;
+  --lively-indigo: #6366f1;
+  --lively-indigo-dark: #4f46e5;
+  --lively-cyan: #06b6d4;
+  --lively-dark: #0f172a;
+  --lively-light: #f8fafc;
+  --lively-glow: rgba(59, 130, 246, 0.35);
+}
+
+/* ---------- Latar belakang halaman ---------- */
+body {
+  background:
+    linear-gradient(135deg, rgba(59, 130, 246, 0.06) 0%, rgba(99, 102, 241, 0.06) 50%, rgba(6, 182, 212, 0.06) 100%),
+    var(--lively-light);
+  background-attachment: fixed;
+}
+
+/* ---------- Navbar / Header ---------- */
+.main-header.navbar {
+  background: linear-gradient(90deg, #ffffff 0%, #f8fafc 100%) !important;
+  border-bottom: 1px solid rgba(59, 130, 246, 0.15) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04) !important;
+}
+
+.main-header .nav-link {
+  color: var(--lively-dark) !important;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.main-header .nav-link:hover,
+.main-header .nav-link:focus {
+  color: var(--lively-blue) !important;
+}
+
+/* ---------- Sidebar ---------- */
+.main-sidebar {
+  background: linear-gradient(180deg, var(--lively-blue) 0%, var(--lively-indigo) 100%) !important;
+  box-shadow: 0 8px 30px var(--lively-glow) !important;
+}
+
+.main-sidebar .brand-link {
+  color: #fff !important;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.25);
+}
+
+.main-sidebar .nav-link {
+  color: rgba(255,255,255,0.85) !important;
+  border-left: 3px solid transparent;
+  transition: all 0.25s ease;
+  border-radius: 0 12px 12px 0;
+  margin: 4px 8px;
+}
+.main-sidebar .nav-link:hover,
+.main-sidebar .nav-link.active {
+  color: #fff !important;
+  background: rgba(255,255,255,0.12) !important;
+  border-left: 3px solid #fff !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.main-sidebar .nav-icon {
+  color: #fff !important;
+}
+
+/* ---------- Content wrapper ---------- */
+.content-wrapper,
+.content {
+  background: transparent !important;
+}
+
+/* ---------- Kartu / Card ---------- */
+.card {
+  border: none !important;
+  border-radius: 20px !important;
+  background: #fff !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06) !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.10) !important;
+}
+
+.card-body {
+  padding: 1.75rem !important;
+}
+
+/* ---------- Kartu statistik (gradient) ---------- */
+.stat-card {
+  position: relative;
+  border-radius: 24px !important;
+  padding: 1.5rem !important;
+  color: #fff;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12) !important;
+  transition: transform 0.3s ease;
+}
+.stat-card:hover {
+  transform: translateY(-6px);
+}
+.stat-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  background: linear-gradient(135deg, var(--lively-blue) 0%, var(--lively-indigo) 100%);
+  opacity: 0.92;
+  z-index: 0;
+}
+.stat-card.cyan::before {
+  background: linear-gradient(135deg, var(--lively-cyan) 0%, #0891b2 100%);
+}
+.stat-card.blue::before {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+}
+.stat-card.indigo::before {
+  background: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+}
+.stat-card .card-body {
+  position: relative;
+  z-index: 1;
+  padding: 1.5rem !important;
+  background: transparent !important;
+}
+.stat-card .stat-value {
+  font-size: 2.25rem;
+  font-weight: 800;
+  margin: 0;
+}
+.stat-card .stat-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  opacity: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.stat-card .stat-icon {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(6px);
+  display: grid;
+  place-items: center;
+  font-size: 1.25rem;
+  opacity: 0.85;
+}
+
+/* ---------- Tombol ---------- */
+.btn {
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  transition: all 0.2s ease !important;
+}
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn-lively {
+  background: linear-gradient(135deg, var(--lively-blue) 0%, var(--lively-indigo) 100%) !important;
+  border: none !important;
+  color: #fff !important;
+  box-shadow: 0 6px 16px var(--lively-glow) !important;
+}
+.btn-lively:hover {
+  background: linear-gradient(135deg, var(--lively-blue-dark) 0%, var(--lively-indigo-dark) 100%) !important;
+  color: #fff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px var(--lively-glow) !important;
+}
+
+.btn-outline-lively {
+  border: 2px solid var(--lively-blue) !important;
+  color: var(--lively-blue) !important;
+  background: transparent !important;
+}
+.btn-outline-lively:hover {
+  background: var(--lively-blue) !important;
+  color: #fff !important;
+  transform: translateY(-2px);
+}
+
+/* ---------- Tabel ---------- */
+.table-modern {
+  border-radius: 16px;
+  overflow: hidden;
+}
+.table-modern thead th {
+  background: #f8fafc;
+  color: var(--lively-dark);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  border-bottom: 2px solid #e2e8f0;
+  padding: 1rem;
+}
+.table-modern tbody td {
+  padding: 1rem;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+.table-modern tbody tr:hover {
+  background: linear-gradient(90deg, rgba(59, 130, 246, 0.04), rgba(99, 102, 241, 0.04));
+}
+
+/* ---------- Badge ---------- */
+.badge-lively {
+  background: linear-gradient(135deg, var(--lively-blue) 0%, var(--lively-indigo) 100%) !important;
+  color: #fff !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  letter-spacing: 0.5px;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  box-shadow: 0 4px 12px var(--lively-glow);
+  animation: lively-pulse-glow 3s ease-in-out infinite;
+}
+
+/* ---------- Teks gradien ---------- */
+.text-gradient {
+  background: linear-gradient(135deg, var(--lively-blue) 0%, var(--lively-indigo) 50%, var(--lively-cyan) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800;
+}
+
+/* ---------- Alert ---------- */
+.alert {
+  border: none !important;
+  border-radius: 14px !important;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+.alert-success {
+  background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%) !important;
+  color: #065f46 !important;
+}
+.alert-danger {
+  background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%) !important;
+  color: #991b1b !important;
+}
+
+/* ---------- Scrollbar ---------- */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, var(--lively-blue), var(--lively-indigo));
+  border-radius: 999px;
+  border: 2px solid #f1f5f9;
+}
+::-webkit-scrollbar-thumb:hover {
+  filter: brightness(1.15);
+}
+
+/* ---------- Animasi ---------- */
+@keyframes lively-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes lively-fade-in-up {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes lively-pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 var(--lively-glow); }
+  50% { box-shadow: 0 0 20px 10px var(--lively-glow); }
+}
+.animate-float { animation: lively-float 5s ease-in-out infinite; }
+.animate-fade-in-up { animation: lively-fade-in-up 0.7s ease-out both; }
+
+/* ---------- Blob dekorasi ---------- */
+.decor-blob {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: 0;
+}
+.decor-blob-1 {
+  width: 360px; height: 360px;
+  background: var(--lively-blue);
+  top: -8%; left: -8%;
+  animation: lively-blob 10s ease-in-out infinite;
+}
+.decor-blob-2 {
+  width: 300px; height: 300px;
+  background: var(--lively-indigo);
+  bottom: -6%; right: -6%;
+  animation: lively-blob 12s ease-in-out infinite;
+  animation-delay: -4s;
+}
+@keyframes lively-blob {
+  0% { transform: translate(0,0) scale(1); }
+  33% { transform: translate(30px,-50px) scale(1.1); }
+  66% { transform: translate(-20px,20px) scale(0.9); }
+  100% { transform: translate(0,0) scale(1); }
+}
+
+/* ---------- Utilitas ---------- */
+.shadow-glow { box-shadow: 0 0 30px var(--lively-glow); }
+.glassmorphism {
+  background: rgba(255,255,255,0.7) !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.5) !important;
+}
